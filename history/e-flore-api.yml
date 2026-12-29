@@ -1,7 +1,7 @@
 url: https://api.tela-botanica.org/service:eflore:0.1/bdtfx/taxons/
 status: down
 code: 503
-responseTime: 462
-lastUpdated: 2026-12-29T11:51:14.365Z
+responseTime: 250
+lastUpdated: 2026-12-29T19:25:09.417Z
 startTime: 2022-03-14T10:45:32.000Z
 generator: Upptime <https://github.com/upptime/upptime>
